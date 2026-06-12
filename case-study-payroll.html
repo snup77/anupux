@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Payroll: Anup Sheth</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Anup Sheth</a>
+      <ul class="nav-links">
+        <li><a href="case-study-marketplace.html">Marketplace</a></li>
+        <li><a href="case-study-payroll.html" class="active">Payroll</a></li>
+        <li><a href="design-experience.html">Design Work</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Case Study Hero -->
+  <section class="case-hero">
+    <div class="container">
+      <div class="pill">Case Study · Paylocity</div>
+      <h1 class="section-title" style="font-size: clamp(2.25rem, 5vw, 3.75rem); margin-bottom: 0;">Payroll</h1>
+      <div class="case-hero-meta">
+        <div class="meta-item">
+          <span class="meta-label">Company</span>
+          <span class="meta-value">Paylocity</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Product</span>
+          <span class="meta-value">Run Payroll (Payroll Refresh, Phase II)</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">My Role</span>
+          <span class="meta-value">UX Researcher</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Methods</span>
+          <span class="meta-value">Moderated Usability Testing · SUS · Prototype Evaluation</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Participants</span>
+          <span class="meta-value">10 payroll administrators</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Case Study Banner -->
+  <div class="case-banner" style="background: linear-gradient(135deg, #F0FDF4 0%, #86EFAC 100%);">
+    💰
+  </div>
+
+  <!-- Case Study Feature Image -->
+  <div class="case-image">
+    <img src="images/payroll-hero.png" alt="Paylocity Run Payroll screen screenshot" />
+  </div>
+
+  <!-- Case Study Content -->
+  <div class="case-content">
+
+    <h2>Overview</h2>
+    <p>
+      Payroll is the core of Paylocity's product: the workflow HR administrators rely on every pay period to review timecards, process pay, resolve errors, and submit payroll on time. As part of a broader "Payroll Refresh," the team was redesigning this experience to close usability gaps and modernize a workflow that hadn't kept pace with the rest of the product.
+    </p>
+    <p>
+      I led the Phase II usability study, evaluating a redesigned prototype of the full run-payroll experience, from starting payroll through to submission, with a mix of current customers and non-customers.
+    </p>
+
+    <h2>The Problem</h2>
+    <p>
+      Running payroll is high-stakes and time-sensitive: errors are costly, and admins need to feel confident every step of the way. Internally, Sales had also flagged payroll as a weak point in demos. In 2023, only 28% of Sales Consultants considered payroll "competitive," improving to 65% by March 2024, but with clear room left to improve.
+    </p>
+    <p>
+      The team needed to know whether the redesigned prototype actually closed the gaps admins experienced in the current product, particularly around navigation, comparing payrolls, and the dated UI, without requiring changes outside existing system and technical constraints.
+    </p>
+
+    <h2>Research Goals</h2>
+    <ul>
+      <li>Identify usability, learnability, and discoverability gaps in the redesigned run-payroll experience.</li>
+      <li>Uncover barriers to content comprehension across the workflow.</li>
+      <li>Understand how customers actually process payroll, end to end.</li>
+      <li>Determine the visual efficacy of the proposed designs.</li>
+    </ul>
+
+    <h2>Research Approach</h2>
+    <p>
+      I ran 60-minute moderated usability sessions with 10 payroll administrators (5 current Paylocity customers and 5 non-customers) across healthcare, automotive, manufacturing, and higher education. Each participant worked through a series of realistic tasks in an interactive prototype covering the full run-payroll journey: checking outstanding approvals, reviewing timecards, creating a batch, adjusting pay, resolving errors, comparing payrolls, and submitting for approval. Sessions ended with a System Usability Scale (SUS) survey and an open discussion of their experience, challenges, and expectations.
+    </p>
+
+    <h2>Key Findings</h2>
+    <div class="insight-cards">
+      <div class="insight-card">
+        <div class="insight-num">75.5</div>
+        <p>SUS score, above the industry standard (68), with room to reach the design-iteration goal of 85.</p>
+      </div>
+      <div class="insight-card">
+        <div class="insight-num">40%</div>
+        <p>complete success rate on "import timesheets," one of the lowest-scoring tasks in the study.</p>
+      </div>
+      <div class="insight-card">
+        <div class="insight-num">50%</div>
+        <p>complete success rate on "resolve errors." Language and feedback issues left admins unsure if fixes had worked.</p>
+      </div>
+      <div class="insight-card">
+        <div class="insight-num">40%</div>
+        <p>complete success rate on "fix variance." Small text made differences between payrolls easy to miss.</p>
+      </div>
+    </div>
+
+    <p>The study surfaced issues across nearly every stage of the workflow:</p>
+
+    <ul>
+      <li>
+        <strong>Checking outstanding approvals comes too late.</strong> Admins expect to review outstanding approvals <em>before</em> starting payroll, but the redesigned Timecard Summary page was only reachable <em>after</em> clicking "Start Payroll," which several participants read as an action that would immediately run payroll. Participants instinctively looked for an "Approvals" link in the header or on the landing page instead.
+      </li>
+      <li>
+        <strong>Timecard Summary is missing functionality admins rely on.</strong> Even once found, the page didn't show the on-screen Master Timecard Summary or additional pay types/earnings, forcing admins back into Time &amp; Labor and breaking their flow.
+      </li>
+      <li>
+        <strong>The Details page is hidden in plain sight.</strong> On the Pay Grid, participants didn't realize that clicking an employee's name opened the Details page where additional earnings codes could be added. Most clicked the Actions icon instead, expecting that to be the entry point.
+      </li>
+      <li>
+        <strong>The earnings code list overwhelms.</strong> Once in Employee Details, a long, code-first list of earnings options made it hard for admins unfamiliar with specific codes to find what they needed quickly.
+      </li>
+      <li>
+        <strong>"Dismiss" sends the wrong signal.</strong> In the Review step, several participants believed the "Dismiss" button would cancel or reject a pending direct deposit change, rather than acknowledge it, and some expected an "Approve" option that wasn't there. Separately, not all resolved actions were reflected as completed, leaving admins unsure whether their fix had actually taken effect.
+      </li>
+      <li>
+        <strong>Small text hides real variances.</strong> On the Summary page, several participants overlooked payroll differences entirely because the comparison text, including a 50% variance figure, was too small to register, especially next to the chart.
+      </li>
+      <li>
+        <strong>The "compare payrolls" feature isn't useful for everyone.</strong> Admins in industries with highly variable payroll (healthcare, manufacturing), where overtime and PTO swing widely period to period, said a period-over-period comparison wasn't meaningful, and they skipped it entirely.
+      </li>
+      <li>
+        <strong>Errors are caught earlier than the Summary page.</strong> By the time admins reach Summary, most hour-related errors have already been caught while reviewing timecards or during an audit, meaning Summary needs to support a different kind of review, not duplicate one that's already happened.
+      </li>
+    </ul>
+
+    <h2>Recommendations & Impact</h2>
+    <p>
+      Recommendations were scoped to be testable within existing technical constraints, and organized so Product could prioritize by effort and impact:
+    </p>
+    <ul>
+      <li><strong>Reposition the approvals check.</strong> Surface outstanding approvals before "Start Payroll" is framed as the entry point, or make Timecard Summary reachable from wherever admins naturally look first (header, landing page).</li>
+      <li><strong>Bring Time &amp; Labor into Payroll.</strong> Let admins review individual employee timecards and all pay types directly from Pay Entry, so they're not forced to leave the payroll flow.</li>
+      <li><strong>Make the Details page discoverable.</strong> Surface "Check Details" from the Actions menu on the Pay Grid, since that's where admins look first.</li>
+      <li><strong>Restructure earnings codes.</strong> Add search, lead with plain-language descriptions instead of codes, and group options into Earnings, Deductions, and Taxes.</li>
+      <li><strong>Fix Review language and feedback.</strong> Rename "Dismiss" to "Marked as Reviewed," and ensure every resolved action, including high-risk pay frequency flags, shows as completed for audit purposes.</li>
+      <li><strong>Improve variance visibility.</strong> Increase default text size on Summary and support browser zoom / text resizing, in partnership with the design system team.</li>
+      <li><strong>Rethink the default Summary view.</strong> Rather than leading with a payroll-to-payroll comparison, offer an alternative visualization and employee-detail view that delivers value to admins whose payrolls vary too much to compare meaningfully.</li>
+      <li><strong>Progressive disclosure for Batch Setup.</strong> Move rarely-used options under an "Advanced features" section, since most admins only name or merge batches.</li>
+      <li><strong>Add a way to loop in supervisors.</strong> Give admins an in-product path to contact a supervisor before editing an employee's hours, something they currently do outside the product as a matter of course.</li>
+    </ul>
+    <p>
+      These findings and recommendations were shared with Product for prioritization in the following quarter, with the highest-impact changes, particularly around approvals placement and error resolution language, queued for validation in the next round of usability testing.
+    </p>
+
+    <h2>Reflections</h2>
+    <p>
+      What stood out most in this study was how often the "right" answer depended on context the design alone couldn't communicate, like the fact that admins in variable-payroll industries don't find payroll comparisons useful, while others do. It reinforced that "redesign the UI" isn't enough; you have to design for the variety of mental models and workflows admins bring with them, especially in a product as deeply embedded in someone's routine as payroll.
+    </p>
+    <p>
+      I also came away with a sharper appreciation for how much small language choices matter in high-stakes flows. A single word like "Dismiss" was enough to make several admins hesitate before completing a task they otherwise understood perfectly well.
+    </p>
+
+  </div>
+
+  <!-- Case nav -->
+  <div class="case-nav">
+    <a href="case-study-marketplace.html">← Marketplace</a>
+    <a href="design-experience.html">Design Work →</a>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <span class="footer-name">Anup Sheth</span>
+        <span class="footer-copy">UX Researcher &amp; Designer</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

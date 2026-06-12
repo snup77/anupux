@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marketplace: Anup Sheth</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">Anup Sheth</a>
+      <ul class="nav-links">
+        <li><a href="case-study-marketplace.html" class="active">Marketplace</a></li>
+        <li><a href="case-study-payroll.html">Payroll</a></li>
+        <li><a href="design-experience.html">Design Work</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Case Study Hero -->
+  <section class="case-hero">
+    <div class="container">
+      <div class="pill">Case Study · Paylocity</div>
+      <h1 class="section-title" style="font-size: clamp(2.25rem, 5vw, 3.75rem); margin-bottom: 0;">Marketplace</h1>
+      <div class="case-hero-meta">
+        <div class="meta-item">
+          <span class="meta-label">Company</span>
+          <span class="meta-value">Paylocity</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Product</span>
+          <span class="meta-value">Client-Facing Integration Marketplace</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">My Role</span>
+          <span class="meta-value">UX Researcher</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Methods</span>
+          <span class="meta-value">Moderated Usability Testing · Interviews · SUS</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-label">Participants</span>
+          <span class="meta-value">23 HR admins, 2 rounds</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Case Study Banner -->
+  <div class="case-banner marketplace-bg" style="background: linear-gradient(135deg, #EEF2FF 0%, #C7D2FE 100%);">
+    🛒
+  </div>
+
+  <!-- Case Study Feature Image -->
+  <div class="case-image">
+    <img src="images/marketplace-hero.png" alt="Paylocity Marketplace integration page screenshot" />
+  </div>
+
+  <!-- Case Study Content -->
+  <div class="case-content">
+
+    <h2>Overview</h2>
+    <p>
+      Paylocity's Marketplace lets customers discover, evaluate, purchase, and implement third-party integrations, everything from 401(k) providers to benefits administration tools, directly within their HR &amp; Payroll platform. It's designed to work as a self-service storefront: customers find a partner, request the integration, and work with a Partner Implementation Team to get it set up.
+    </p>
+    <p>
+      I led research to understand the entire end-to-end Marketplace experience, including discovery, evaluation, purchase, and implementation, across two rounds of moderated usability testing and interviews with 23 HR administrators.
+    </p>
+
+    <h2>The Problem</h2>
+    <p>
+      Marketplace was a strategic priority: the business wanted to grow self-service Marketplace revenue and reduce the load on Sales and Support teams who were fielding integration requests manually. But Marketplace was originally designed with a narrow user in mind, HR admins, while in reality, a much wider range of people were interacting with it, from brokers to developers to enterprise IT leads.
+    </p>
+    <p>
+      Leadership needed to know: where in the journey, discovery, evaluation, purchase, or implementation, were customers getting stuck, and why?
+    </p>
+
+    <h2>Research Goals</h2>
+    <ul>
+      <li>Map the end-to-end process customers go through to discover, purchase, implement, and manage an integration.</li>
+      <li>Identify usability, usefulness, and other barriers across the client-facing Marketplace experience.</li>
+      <li>Establish a baseline measure of perceived usability (SUS) and usefulness to track improvement over time.</li>
+    </ul>
+
+    <h2>Research Approach</h2>
+    <p>
+      I ran two rounds of moderated, remote usability studies and interviews:
+    </p>
+    <ul>
+      <li><strong>Round 1 (15 participants):</strong> Stakeholder interviews with Sales &amp; Implementation, a usability test of the purchase flow, and a customer-journey interview, paired with SUS collection, focused on overall findability and the purchase experience.</li>
+      <li><strong>Round 2 (8 participants):</strong> A usability study and workflow evaluation, also with SUS collection, focused on evaluating two real integration workflows end to end: a <em>Data Integration</em> (401(k) provider) and a <em>Weblink Integration</em> (Ease, a benefits administration platform), including the implementation emails customers receive afterward.</li>
+    </ul>
+    <p>
+      Participants were HR admins responsible for finding and executing integrations, managing recruiting, benefits enrollment, or personnel records. The group included 16 current Paylocity customers and 7 non-customers, spanning Financial Services, IT Services, Health, Manufacturing, Property Management, and Education, at companies ranging from 20 to 1,000 employees.
+    </p>
+
+    <h2>Key Findings</h2>
+    <div class="insight-cards">
+      <div class="insight-card">
+        <div class="insight-num">80</div>
+        <p>SUS score, above the industry average of 68, but masking real usability gaps in discovery and purchase.</p>
+      </div>
+      <div class="insight-card">
+        <div class="insight-num">50%</div>
+        <p>of participants couldn't successfully find Marketplace on their own; the other 50% failed the task entirely.</p>
+      </div>
+      <div class="insight-card">
+        <div class="insight-num">88%</div>
+        <p>completed "find an integration" successfully once inside Marketplace. The entry point was the real blocker.</p>
+      </div>
+      <div class="insight-card">
+        <div class="insight-num">75</div>
+        <p>perceived usefulness score, reflecting how well participants felt Marketplace met their needs once they got there.</p>
+      </div>
+    </div>
+
+    <p>
+      Despite a strong topline SUS score, four core issues consistently blocked customers from discovering, evaluating, purchasing, and implementing integrations successfully:
+    </p>
+
+    <ul>
+      <li>
+        <strong>Marketplace isn't discoverable.</strong> Participants expected to find integration management under <em>Configurations</em> in HR &amp; Payroll. Their mental model was that an integration is something you <em>configure</em>, not something you <em>shop for</em>. Marketplace's "storefront" framing didn't match how customers think about integrations at all, so many never found it.
+      </li>
+      <li>
+        <strong>Missing information blocks confident purchasing decisions.</strong> Integration descriptions were missing key details, such as what data fields are pushed or pulled, what counts as an "employee" for pricing purposes, and how much the tech partner itself charges. Unclear terminology like "180/360 Integration" left participants with unresolved questions they couldn't answer on their own.
+      </li>
+      <li>
+        <strong>Expert support is hard to reach, both before and after purchase.</strong> Before buying, customers struggled to find someone at Paylocity who could answer technical questions. After implementation, when data wasn't syncing correctly, they were left troubleshooting alone. One participant, an HR Manager at Planned Parenthood, described it directly:
+      </li>
+    </ul>
+
+    <div class="quote-block">
+      <p>"A few months ago, I had an Ease integration, and I didn't get an email letting me know… and the salesperson reached back out to me months later… and said it was done. There was definitely a breakdown in communication."</p>
+      <cite>Jamille Hamlet, Human Resources Manager, Planned Parenthood</cite>
+    </div>
+
+    <ul>
+      <li>
+        <strong>"Begin Integration" doesn't match expectations.</strong> Clicking this button surprised participants. They expected an automated process to kick off, but instead landed on an Integration Request Form. The same label pointed to different destinations across different integration drawers, compounding the confusion.
+      </li>
+      <li>
+        <strong>Implementation status is invisible.</strong> Once a purchase was made, customers had no reliable way to track where they stood. Status updates arrived via email, but those emails got lost in the volume of communications customers already receive from Paylocity. On top of that, implementation timelines varied unpredictably between integration types, with no explanation of why.
+      </li>
+    </ul>
+
+    <h2>Recommendations & Impact</h2>
+    <p>
+      I grouped recommendations by where in the journey they'd have the most impact, prioritizing short-term fixes the team could act on quickly alongside longer-term investments:
+    </p>
+    <ul>
+      <li><strong>Improve discoverability:</strong> add entry points to Marketplace from within the Configurations tab and other places customers naturally look when thinking about integrations, paired with further research to identify the highest-value placements.</li>
+      <li><strong>Close information gaps:</strong> enrich integration descriptions with feature details, UI screenshots, data field lists, and clearer pricing guidance, including working with tech partners to surface their own pricing.</li>
+      <li><strong>Make expert help reachable:</strong> short term, add a "Contact an Expert" button directly in Marketplace; long term, build out fuller integration summaries and explore an AI assistant for technical questions.</li>
+      <li><strong>Fix the "Begin Integration" button:</strong> re-evaluate this CTA across every integration drawer and update copy to match the actual destination (e.g., "Continue to Purchase" for ADP).</li>
+      <li><strong>Surface implementation status in-product:</strong> pull live status from Salesforce into Client Hub / My Integrations, provide average time estimates after purchase, and give customers direct contact info for their Partner Implementation team rather than a generic inbox.</li>
+    </ul>
+    <p>
+      These recommendations were prioritized with the Product and Partner Integration teams for near-term implementation, and shared with the Vision Design team to inform the longer-term Marketplace roadmap.
+    </p>
+
+    <h2>Reflections</h2>
+    <p>
+      The biggest lesson from this project was how much a strong topline metric (an 80 SUS score, above the industry average) can mask underlying friction. Half of participants couldn't even find Marketplace, a problem no usability score on the "inside" of the product would ever surface. It reinforced how important it is to test the entire journey, including the parts that happen <em>before</em> someone reaches the product, not just the polished flows inside it.
+    </p>
+    <p>
+      It also underscored a recurring theme across enterprise research: customers don't think in terms of product taxonomy ("Marketplace"), they think in terms of their own workflows ("I need to configure an integration"). Designing, and naming things, around the customer's mental model rather than the org chart is something I now bring into every research plan.
+    </p>
+
+  </div>
+
+  <!-- Case nav -->
+  <div class="case-nav">
+    <a href="index.html">← Back to home</a>
+    <a href="case-study-payroll.html">Next: Payroll →</a>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <span class="footer-name">Anup Sheth</span>
+        <span class="footer-copy">UX Researcher &amp; Designer</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
